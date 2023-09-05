@@ -26,3 +26,5 @@ npm start
 ```
 npm run start:db
 ```
+
+Explore your book collection and enjoy effortless book management with the Book App.
